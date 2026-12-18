@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.egg-info/
+coverage.xml
+.coverage
+*.log
+
+# The repository-level ignore excludes JSON globally; keep E.I.P.A.R.A. data trackable.
+!**/*.json

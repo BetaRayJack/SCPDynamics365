@@ -1,24 +1,12 @@
-# SCPDynamics365
-Dynamics 365 Repository to Ideas of Plugins &amp; Js
+# Repositorio de proyectos
 
-## Empaquetado PCF
+Este repositorio contiene dos proyectos independientes:
 
-El PCF de prueba empaquetable está en [PCF/TestPcfPack](PCF/TestPcfPack).
+- [Dynamics 365, plugins, recursos web y PCF](./Dynamics365/README.md)
+- [E.I.P.A.R.A.](./EIPARA/README.md)
 
-Para generar el paquete:
+## Estructura
 
-1. Ejecuta `npm install` dentro de [PCF/TestPcfPack](PCF/TestPcfPack).
-2. Ejecuta `npm run build` dentro de [PCF/TestPcfPack](PCF/TestPcfPack).
-3. Empaqueta la solución con `pac solution pack --zipfile .\artifacts\TestPcfSolution.zip --folder .\Solution\TestPcfSolution\src` desde [Solution/TestPcfSolution](Solution/TestPcfSolution).
-
-Para subirlo a un entorno de pruebas:
-
-1. Inicia sesión en Power Platform con `pac auth create --url https://<tu-entorno>.crm.dynamics.com`.
-2. Importa el zip con `pac solution import --path .\artifacts\TestPcfSolution.zip` desde [Solution/TestPcfSolution](Solution/TestPcfSolution) o desde la raíz del repositorio.
-3. Si el entorno no refresca el componente, publica las personalizaciones con `pac solution publish`.
-
-## Proyectos
-
-- `ScpPlugins`: ensamblado .NET para plugins.
-- `WebResources`: recursos JavaScript.
-- `PCF/TestPcfPack`: PCF de prueba listo para empaquetado.
+- `Dynamics365/`: solución Dataverse, plugins C#, recursos web y proyectos PCF.
+- `EIPARA/`: aplicación local Python con terminal Textual y catálogo SQLite.
+- `.github/` y `.gitignore`: configuración compartida del repositorio.
